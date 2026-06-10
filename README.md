@@ -1,16 +1,18 @@
-## Hi there 👋
+## Hi, I'm Dikshitha M 👋
 
-<!--
-**Dikshitha-mohan/Dikshitha-mohan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ECE undergraduate at Mysuru Royal Institute of Technology (2026)
+Passionate about VLSI Design, RTL coding, and digital circuits.
 
-Here are some ideas to get you started:
+### Skills
+- **HDL:** Verilog (RTL design, testbench writing)
+- **Tools:** Xilinx ISE, MATLAB, Keil µVision, Arduino IDE
+- **Core:** CMOS device physics, FSMs, logic synthesis, layout basics
+- **OS:** Linux, Windows
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Certifications
+- Intel India STEM Skills Program for Women – VLSI
+- RF Design Workshop – Keysight ADS
+
+### Connect
+📧 dikshitharanu@gmail.com
+📍 Mysuru, Karnataka
